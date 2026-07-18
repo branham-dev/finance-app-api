@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: finance-app-api
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/finance_db
+    username: finance_user
+    password: finance_password
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+
+    open-in-view: false
+
+    properties:
+      hibernate:
+        format_sql: true
